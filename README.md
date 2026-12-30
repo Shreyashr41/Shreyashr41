@@ -12,7 +12,7 @@
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Shreyashr41/Shreyashr41/main/assets/pixel-lab.svg" width="100%" alt="Animated pixel-art developer workstation with terminal and build progress"/>
+  <img src="https://raw.githubusercontent.com/Shreyashr41/Shreyashr41/main/assets/pixel-lab.svg" width="100%" alt="Animated 8-bit developer room: coder at a glowing monitor, neon city outside, and a pixel cat on the desk"/>
 </p>
 
 ---
